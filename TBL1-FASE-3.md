@@ -1,3 +1,32 @@
+## Problematização
+
+Imaginando o contexto onde vocês foram contratados para realizar a
+inspeção em um projeto de banco de dados de uma farmácia, vocês irão ter em
+mãos todos os artefatos gerados, sejam eles DER, lógico e metadados. O contexto
+ao qual o banco foi inicialmente produzido segue a baixo.
+
+
+O banco de dados deveria armazenar informações dos produtos vendidos,
+referentes ao preço unitário do produto, quantidade em estoque, tipo de
+embalagem, nome comercial e seu código de controle. Os produtos da farmácia são
+categorizados em medicamento e perfumaria, sendo que um mesmo fabricante
+pode fornecer diversos produtos para a farmácia. Os produtos identificados como
+perfumaria contém informações de fragrância e tipo, sendo que os produtos
+identificados como medicamento possuem tarja e fórmula. Os fabricantes
+(fornecedores) possuem endereço de distribuição composto por rua, cep, número e
+bairro, além de nome, telefone e CGC para identificação. Para controlar as vendas
+da farmácia é necessário armazenar informações de impostos, preço total, data da
+compra e número da nota fiscal para identificação. Para a compra de um
+medicamento na farmácia é necessário apresentar uma receita, onde são
+necessárias as informações de data de emissão da receita e o crm do médico. Para
+a finalização do processo de venda são armazenados os dados do cliente da
+mesma, sendo referentes a nome, cpf e id. Aplique a técnica de inspeção para
+avaliação do projeto inicial apresentado abaixo, destacando e justificando os erros
+encontrados nos diferentes níveis de projeto.
+
+
+** O time deve analizar a problematica gerada na questão anterior, e produzir um relatório de correção. Com Base nas Inspeção feita no DER, lógico e dicionário de dados realizada pelo grupo, foi levantado os seguintes pontos: **
+
 |Identificador |Descrição do Defeito|Criticidade|Proposta de reparo|Prazo sugerido para reparos|
 |:-:|:--:|:-------:|:-----:|:-----:|
 |#1-Lógico|Há uma cardinalidade sem necessidade na tabela de "VENDA"|8 pontos|Retirar a cardinalidade da tabela|a|

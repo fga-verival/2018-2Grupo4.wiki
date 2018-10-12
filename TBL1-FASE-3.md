@@ -27,6 +27,15 @@ encontrados nos diferentes níveis de projeto.
 
 ** O time deve analizar a problematica gerada na questão anterior, e produzir um relatório de correção. Com Base nas Inspeção feita no DER, lógico e dicionário de dados realizada pelo grupo, foi levantado os seguintes pontos: **
 
+** Observação: **
+
+Para a criticidade foi utilizado a pontuação de fibonacci e a unidade do prazo é em minutos.
+
+A criticidade pode variar de 3 até 21. 
+
+
+## Relatório de Correção
+
 |Identificador |Descrição do Defeito|Criticidade|Proposta de reparo|Prazo sugerido para reparos|
 |:-:|:--:|:-------:|:-----:|:-----:|
 |#1-Lógico|Há uma cardinalidade sem necessidade na tabela de "VENDA"|8 pontos|Retirar a cardinalidade da tabela|a|
